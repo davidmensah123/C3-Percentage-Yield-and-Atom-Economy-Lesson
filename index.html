@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Percentage Yield and Atom Economy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        body { 
+            font-family: 'Inter', sans-serif; 
+            scroll-behavior: smooth;
+        }
+        
+        .section-card {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .formula-box {
+            background: #1e293b;
+            color: #f8fafc;
+        }
+
+        .correct-input {
+            @apply border-green-500 bg-green-50 ring-4 ring-green-100;
+        }
+
+        .incorrect-input {
+            @apply border-rose-500 bg-rose-50 ring-4 ring-rose-100;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 pb-20">
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-700 to-indigo-800 text-white py-16 px-6 shadow-xl mb-12">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+                <div>
+                    <h1 class="text-5xl font-extrabold flex items-center gap-4">
+                        <i data-lucide="flask-conical" class="w-12 h-12 text-blue-200"></i>
+                        Percentage Yield and Atom Economy
+                    </h1>
+                    <p class="text-blue-100 text-xl mt-4 opacity-90 max-w-2xl">
+                        A unified laboratory dashboard for measuring chemical reaction efficiency and environmental sustainability.
+                    </p>
+                </div>
+                <div class="hidden lg:flex gap-4 text-center">
+                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/20">
+                        <p class="text-2xl font-bold">100%</p><p class="text-[10px] uppercase tracking-widest">Goal AE</p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/20">
+                        <p class="text-2xl font-bold text-green-400">MAX</p><p class="text-[10px] uppercase tracking-widest">Profitability</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 space-y-20">
+        
+        <!-- SECTION 1: PERCENTAGE YIELD -->
+        <section id="yield" class="section-card space-y-8">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="p-3 bg-blue-600 rounded-xl text-white shadow-lg"><i data-lucide="target" class="w-8 h-8"></i></div>
+                <h2 class="text-3xl font-bold text-slate-800">Part 1: Percentage Yield Analysis</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-center">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-blue-700">
+                        <i data-lucide="book-open" class="w-5 h-5"></i> Definition
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed italic text-lg">
+                        "Percentage yield measures the efficiency of a reaction. It is the ratio of the actual yield obtained to the maximum theoretical yield calculated."
+                    </p>
+                    <div class="mt-6 p-4 bg-slate-50 rounded-2xl border-l-4 border-blue-500">
+                        <p class="text-sm font-bold text-slate-800 mb-2 uppercase tracking-tighter">Limiting Factors</p>
+                        <ul class="text-sm text-slate-500 space-y-1 grid grid-cols-1 sm:grid-cols-2">
+                            <li>• Side reactions</li>
+                            <li>• Product loss in transfer</li>
+                            <li>• Impure starting materials</li>
+                            <li>• Reversible reactions</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="formula-box p-8 rounded-3xl shadow-lg flex flex-col items-center justify-center text-center">
+                    <h3 class="text-xs font-bold uppercase tracking-widest text-blue-400 mb-6">Yield Efficiency Formula</h3>
+                    <div class="flex flex-col items-center gap-4">
+                        <div class="flex items-center gap-6">
+                            <div class="flex flex-col items-center">
+                                <span class="pb-2 border-b-2 border-blue-400 text-2xl font-bold">Actual Yield</span>
+                                <span class="pt-2 text-2xl font-bold text-slate-400">Max Theoretical Yield</span>
+                            </div>
+                            <span class="text-4xl font-bold text-blue-400">× 100 %</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step-by-Step Example: Yield -->
+            <div class="bg-blue-50 p-8 rounded-[2.5rem] border border-blue-100 shadow-inner">
+                <h3 class="text-xl font-bold text-blue-900 mb-6 flex items-center gap-2">
+                    <i data-lucide="list-ordered" class="text-blue-600"></i> Step-by-Step Method: Yield
+                </h3>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-blue-100">
+                        <p class="font-bold text-blue-800 mb-2 underline">Scenario: Burning Magnesium</p>
+                        <p class="text-slate-600 italic">"In a lab, 10.0g of MgO was theoretically expected, but only 8.5g was collected."</p>
+                    </div>
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-blue-100 text-center">
+                            <span class="text-xs font-bold text-blue-400 block mb-1">Step 01</span>
+                            <p class="text-sm font-bold">Identify Actual</p>
+                            <p class="text-lg text-blue-600 font-bold">8.5g</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-blue-100 text-center">
+                            <span class="text-xs font-bold text-blue-400 block mb-1">Step 02</span>
+                            <p class="text-sm font-bold">Identify Theoretical</p>
+                            <p class="text-lg text-blue-600 font-bold">10.0g</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-blue-100 text-center">
+                            <span class="text-xs font-bold text-blue-400 block mb-1">Step 03</span>
+                            <p class="text-sm font-bold">Divide & Multiply</p>
+                            <p class="text-sm">(8.5 ÷ 10) × 100</p>
+                        </div>
+                        <div class="bg-blue-600 p-4 rounded-xl shadow-md text-center text-white">
+                            <span class="text-xs font-bold text-blue-200 block mb-1">Result</span>
+                            <p class="text-sm font-bold text-blue-100">Percentage Yield</p>
+                            <p class="text-xl font-black">85.0%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Yield Practice Tasks -->
+            <div class="space-y-6">
+                <h3 class="text-2xl font-bold text-slate-800 italic border-l-4 border-blue-500 pl-4">Yield Practice Lab</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-y1">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-blue-50 text-blue-600 px-2 py-1 rounded-md uppercase">CaCO₃ Decomposition</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Expected: 80g CaO | Actually Produced: 60g CaO. What is the yield?</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter %" onblur="checkAnswer('y1', 75)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-blue-600 focus:ring-4 focus:ring-blue-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-y2">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-blue-50 text-blue-600 px-2 py-1 rounded-md uppercase">H₂O₂ Synthesis</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Maximum yield: 54g | Actual yield: 30g. Calculate % yield.</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter %" onblur="checkAnswer('y2', 55.5)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-blue-600 focus:ring-4 focus:ring-blue-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-reverse1">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-indigo-50 text-indigo-600 px-2 py-1 rounded-md uppercase">LiOH Advanced Logic</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Produced: 20g LiOH | Yield: 40%. Find the Theoretical Max.</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter grams" onblur="checkAnswer('reverse1', 50)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-indigo-600 focus:ring-4 focus:ring-indigo-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">g</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-slate-200">
+
+        <!-- SECTION 2: ATOM ECONOMY -->
+        <section id="economy" class="section-card space-y-8">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="p-3 bg-emerald-600 rounded-xl text-white shadow-lg"><i data-lucide="recycle" class="w-8 h-8"></i></div>
+                <h2 class="text-3xl font-bold text-slate-800">Part 2: Atom Economy & Sustainability</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-center">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-emerald-700">
+                        <i data-lucide="leaf" class="w-5 h-5"></i> "Green Chemistry"
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed text-lg">
+                        Atom economy identifies pathways that produce the <strong>least waste</strong>. It evaluates how much of the reactant mass becomes the desired product.
+                    </p>
+                    <div class="mt-6 p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
+                        <p class="text-sm text-emerald-800"><strong>Efficiency Rule:</strong> Addition reactions with only one product always have 100% Atom Economy.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-emerald-600 text-white p-8 rounded-3xl shadow-lg flex flex-col items-center justify-center text-center">
+                    <h3 class="text-xs font-bold uppercase tracking-widest opacity-80 mb-6 text-emerald-200">Atom Economy Formula</h3>
+                    <div class="flex flex-col items-center gap-4">
+                        <div class="flex items-center gap-6">
+                            <div class="flex flex-col items-center">
+                                <span class="pb-2 border-b-2 border-emerald-200 text-2xl font-bold italic">Mr of Desired Product</span>
+                                <span class="pt-2 text-2xl font-bold opacity-70">Total Mr of Reactants</span>
+                            </div>
+                            <span class="text-4xl font-bold text-emerald-200">× 100 %</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step-by-Step Example: Atom Economy -->
+            <div class="bg-emerald-50 p-8 rounded-[2.5rem] border border-emerald-100 shadow-inner">
+                <h3 class="text-xl font-bold text-emerald-900 mb-6 flex items-center gap-2">
+                    <i data-lucide="list-ordered" class="text-emerald-600"></i> Step-by-Step Method: Atom Economy
+                </h3>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-emerald-100">
+                        <p class="font-bold text-emerald-800 mb-2 underline">Scenario: Hydrogen Production</p>
+                        <p class="text-slate-600 italic">"CH₄ + H₂O → CO + 3H₂. Find the AE if 3H₂ is the desired product."</p>
+                    </div>
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-emerald-100 text-center">
+                            <span class="text-xs font-bold text-emerald-400 block mb-1">Step 01</span>
+                            <p class="text-sm font-bold">Total Mr Reactants</p>
+                            <p class="text-xs text-slate-500">CH₄(16) + H₂O(18)</p>
+                            <p class="text-lg text-emerald-600 font-bold">34</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-emerald-100 text-center">
+                            <span class="text-xs font-bold text-emerald-400 block mb-1">Step 02</span>
+                            <p class="text-sm font-bold">Mr Desired Product</p>
+                            <p class="text-xs text-slate-500">3 × H₂(2)</p>
+                            <p class="text-lg text-emerald-600 font-bold">6</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-emerald-100 text-center">
+                            <span class="text-xs font-bold text-emerald-400 block mb-1">Step 03</span>
+                            <p class="text-sm font-bold">Divide & Multiply</p>
+                            <p class="text-sm">(6 ÷ 34) × 100</p>
+                        </div>
+                        <div class="bg-emerald-600 p-4 rounded-xl shadow-md text-center text-white">
+                            <span class="text-xs font-bold text-emerald-200 block mb-1">Result</span>
+                            <p class="text-sm font-bold text-emerald-100">Atom Economy</p>
+                            <p class="text-xl font-black">17.6%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <h3 class="text-2xl font-bold text-slate-800 italic border-l-4 border-emerald-500 pl-4">Atom Economy Practice Lab</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-ae1">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-emerald-50 text-emerald-600 px-2 py-1 rounded-md uppercase">Ethanol: Fermentation</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Desired Mr: 92 | Total Mr Reactants: 180. Find AE.</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter %" onblur="checkAnswer('ae1', 51.1)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-emerald-600 focus:ring-4 focus:ring-emerald-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-ae2">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-emerald-50 text-emerald-600 px-2 py-1 rounded-md uppercase">Ethanol: Hydration</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Reaction: C₂H₄ + H₂O → C₂H₅OH. One product. Find AE.</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter %" onblur="checkAnswer('ae2', 100)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-emerald-600 focus:ring-4 focus:ring-emerald-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-ae3">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-emerald-50 text-emerald-600 px-2 py-1 rounded-md uppercase">CuO Reduction</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Desired Mr (2Cu): 127 | Total Mr Reactants: 171. Find AE.</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter %" onblur="checkAnswer('ae3', 74.3)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-emerald-600 focus:ring-4 focus:ring-emerald-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-slate-200">
+
+        <!-- NEW SECTION: CONCEPTUAL PROGRESS CHECK -->
+        <section id="conceptual-check" class="section-card space-y-10">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="p-3 bg-slate-800 rounded-xl text-white shadow-lg"><i data-lucide="check-square" class="w-8 h-8"></i></div>
+                <h2 class="text-3xl font-bold text-slate-800">Part 3: Conceptual Progress Check</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Q1 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-4" id="q-yield">
+                    <p class="font-bold text-lg text-blue-800">1. What is percentage yield?</p>
+                    <textarea placeholder="Type your definition here..." onblur="markText('q-yield', ['actual', 'theoretical', 'ratio', 'efficiency'])" class="w-full p-4 border rounded-2xl h-32 focus:outline-none transition-all"></textarea>
+                    <div class="feedback-msg hidden text-sm font-bold flex items-center gap-2"></div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-4" id="q-economy">
+                    <p class="font-bold text-lg text-emerald-800">2. What is atom economy?</p>
+                    <textarea placeholder="Type your definition here..." onblur="markText('q-economy', ['reactant', 'product', 'waste', 'atoms'])" class="w-full p-4 border rounded-2xl h-32 focus:outline-none transition-all"></textarea>
+                    <div class="feedback-msg hidden text-sm font-bold flex items-center gap-2"></div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-4" id="q-limiting">
+                    <p class="font-bold text-lg text-slate-800">3. State three limiting factors of percentage yield?</p>
+                    <div class="space-y-3">
+                        <input type="text" placeholder="Factor 1" class="factor-input w-full p-3 border rounded-xl focus:outline-none transition-all">
+                        <input type="text" placeholder="Factor 2" class="factor-input w-full p-3 border rounded-xl focus:outline-none transition-all">
+                        <input type="text" placeholder="Factor 3" class="factor-input w-full p-3 border rounded-xl focus:outline-none transition-all">
+                        <button onclick="markFactors('q-limiting')" class="w-full py-3 bg-slate-800 text-white rounded-xl font-bold hover:bg-slate-700 transition-all">Mark Factors</button>
+                    </div>
+                    <div class="feedback-msg hidden text-sm font-bold flex items-center gap-2"></div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-4" id="q-addition">
+                    <p class="font-bold text-lg text-indigo-800">4. What is the percentage atom economy of addition reactions with only one product?</p>
+                    <div class="relative">
+                        <input type="number" placeholder="Enter %" onblur="checkAnswer('addition', 100)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-indigo-600 focus:ring-4 focus:ring-indigo-100">
+                        <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                        <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                    </div>
+                    <div class="feedback-msg hidden text-sm font-bold">Correct! 100% efficiency.</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="max-w-6xl mx-auto px-6 mt-12 text-center text-slate-400 text-xs pb-10 border-t border-slate-200 pt-8">
+        <p>© Consolidate Interactive Module v2.5</p>
+        <p class="mt-2 opacity-50">Data derived from stoichiometric analysis of industrial reaction pathways.</p>
+    </footer>
+
+    <script>
+        // Initialization
+        window.onload = function() {
+            lucide.createIcons();
+        };
+
+        function checkAnswer(taskId, correctValue) {
+            const card = (taskId === 'addition') ? document.getElementById('q-addition') : document.getElementById(`task-${taskId}`);
+            if (!card) return;
+            const input = card.querySelector('input');
+            const icon = card.querySelector('.success-icon');
+            const feedback = card.querySelector('.feedback-msg');
+            
+            const val = parseFloat(input.value);
+            const tolerance = 0.1;
+
+            if (!isNaN(val) && Math.abs(val - correctValue) <= tolerance) {
+                input.classList.remove('incorrect-input');
+                input.classList.add('correct-input');
+                if (icon) icon.classList.remove('hidden');
+                if (feedback) feedback.classList.remove('hidden');
+            } else if (input.value !== "") {
+                input.classList.remove('correct-input');
+                input.classList.add('incorrect-input');
+                if (icon) icon.classList.add('hidden');
+                if (feedback) feedback.classList.add('hidden');
+            }
+        }
+
+        function markText(id, keywords) {
+            const container = document.getElementById(id);
+            const text = container.querySelector('textarea').value.toLowerCase();
+            const feedback = container.querySelector('.feedback-msg');
+            const textarea = container.querySelector('textarea');
+            
+            const matches = keywords.filter(word => text.includes(word));
+            const score = matches.length;
+
+            feedback.classList.remove('hidden');
+            if (score >= 2) {
+                textarea.className = "w-full p-4 border rounded-2xl h-32 focus:outline-none transition-all correct-input";
+                feedback.innerHTML = `<i data-lucide="check-circle" class="w-4 h-4 text-green-600"></i> <span class="text-green-600">Excellent! Your answer includes key scientific terms.</span>`;
+            } else if (text !== "") {
+                textarea.className = "w-full p-4 border rounded-2xl h-32 focus:outline-none transition-all incorrect-input";
+                feedback.innerHTML = `<i data-lucide="alert-circle" class="w-4 h-4 text-rose-600"></i> <span class="text-rose-600">Keep going! Try to include words like: ${keywords.join(', ')}.</span>`;
+            }
+            lucide.createIcons();
+        }
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Percentage Yield and Atom Economy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        body { 
+            font-family: 'Inter', sans-serif; 
+            scroll-behavior: smooth;
+        }
+        
+        .section-card {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .formula-box {
+            background: #1e293b;
+            color: #f8fafc;
+        }
+
+        .correct-input {
+            @apply border-green-500 bg-green-50 ring-4 ring-green-100;
+        }
+
+        .incorrect-input {
+            @apply border-rose-500 bg-rose-50 ring-4 ring-rose-100;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 pb-20">
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-700 to-indigo-800 text-white py-16 px-6 shadow-xl mb-12">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+                <div>
+                    <h1 class="text-5xl font-extrabold flex items-center gap-4">
+                        <i data-lucide="flask-conical" class="w-12 h-12 text-blue-200"></i>
+                        Percentage Yield and Atom Economy
+                    </h1>
+                    <p class="text-blue-100 text-xl mt-4 opacity-90 max-w-2xl">
+                        A unified laboratory dashboard for measuring chemical reaction efficiency and environmental sustainability.
+                    </p>
+                </div>
+                <div class="hidden lg:flex gap-4 text-center">
+                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/20">
+                        <p class="text-2xl font-bold">100%</p><p class="text-[10px] uppercase tracking-widest">Goal AE</p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/20">
+                        <p class="text-2xl font-bold text-green-400">MAX</p><p class="text-[10px] uppercase tracking-widest">Profitability</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 space-y-20">
+        
+        <!-- SECTION 1: PERCENTAGE YIELD -->
+        <section id="yield" class="section-card space-y-8">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="p-3 bg-blue-600 rounded-xl text-white shadow-lg"><i data-lucide="target" class="w-8 h-8"></i></div>
+                <h2 class="text-3xl font-bold text-slate-800">Part 1: Percentage Yield Analysis</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-center">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-blue-700">
+                        <i data-lucide="book-open" class="w-5 h-5"></i> Definition
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed italic text-lg">
+                        "Percentage yield measures the efficiency of a reaction. It is the ratio of the actual yield obtained to the maximum theoretical yield calculated."
+                    </p>
+                    <div class="mt-6 p-4 bg-slate-50 rounded-2xl border-l-4 border-blue-500">
+                        <p class="text-sm font-bold text-slate-800 mb-2 uppercase tracking-tighter">Limiting Factors</p>
+                        <ul class="text-sm text-slate-500 space-y-1 grid grid-cols-1 sm:grid-cols-2">
+                            <li>• Side reactions</li>
+                            <li>• Product loss in transfer</li>
+                            <li>• Impure starting materials</li>
+                            <li>• Reversible reactions</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="formula-box p-8 rounded-3xl shadow-lg flex flex-col items-center justify-center text-center">
+                    <h3 class="text-xs font-bold uppercase tracking-widest text-blue-400 mb-6">Yield Efficiency Formula</h3>
+                    <div class="flex flex-col items-center gap-4">
+                        <div class="flex items-center gap-6">
+                            <div class="flex flex-col items-center">
+                                <span class="pb-2 border-b-2 border-blue-400 text-2xl font-bold">Actual Yield</span>
+                                <span class="pt-2 text-2xl font-bold text-slate-400">Max Theoretical Yield</span>
+                            </div>
+                            <span class="text-4xl font-bold text-blue-400">× 100 %</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step-by-Step Example: Yield -->
+            <div class="bg-blue-50 p-8 rounded-[2.5rem] border border-blue-100 shadow-inner">
+                <h3 class="text-xl font-bold text-blue-900 mb-6 flex items-center gap-2">
+                    <i data-lucide="list-ordered" class="text-blue-600"></i> Step-by-Step Method: Yield
+                </h3>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-blue-100">
+                        <p class="font-bold text-blue-800 mb-2 underline">Scenario: Burning Magnesium</p>
+                        <p class="text-slate-600 italic">"In a lab, 10.0g of MgO was theoretically expected, but only 8.5g was collected."</p>
+                    </div>
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-blue-100 text-center">
+                            <span class="text-xs font-bold text-blue-400 block mb-1">Step 01</span>
+                            <p class="text-sm font-bold">Identify Actual</p>
+                            <p class="text-lg text-blue-600 font-bold">8.5g</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-blue-100 text-center">
+                            <span class="text-xs font-bold text-blue-400 block mb-1">Step 02</span>
+                            <p class="text-sm font-bold">Identify Theoretical</p>
+                            <p class="text-lg text-blue-600 font-bold">10.0g</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-blue-100 text-center">
+                            <span class="text-xs font-bold text-blue-400 block mb-1">Step 03</span>
+                            <p class="text-sm font-bold">Divide & Multiply</p>
+                            <p class="text-sm">(8.5 ÷ 10) × 100</p>
+                        </div>
+                        <div class="bg-blue-600 p-4 rounded-xl shadow-md text-center text-white">
+                            <span class="text-xs font-bold text-blue-200 block mb-1">Result</span>
+                            <p class="text-sm font-bold text-blue-100">Percentage Yield</p>
+                            <p class="text-xl font-black">85.0%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Yield Practice Tasks -->
+            <div class="space-y-6">
+                <h3 class="text-2xl font-bold text-slate-800 italic border-l-4 border-blue-500 pl-4">Yield Practice Lab</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-y1">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-blue-50 text-blue-600 px-2 py-1 rounded-md uppercase">CaCO₃ Decomposition</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Expected: 80g CaO | Actually Produced: 60g CaO. What is the yield?</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter %" onblur="checkAnswer('y1', 75)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-blue-600 focus:ring-4 focus:ring-blue-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-y2">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-blue-50 text-blue-600 px-2 py-1 rounded-md uppercase">H₂O₂ Synthesis</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Maximum yield: 54g | Actual yield: 30g. Calculate % yield.</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter %" onblur="checkAnswer('y2', 55.5)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-blue-600 focus:ring-4 focus:ring-blue-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-reverse1">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-indigo-50 text-indigo-600 px-2 py-1 rounded-md uppercase">LiOH Advanced Logic</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Produced: 20g LiOH | Yield: 40%. Find the Theoretical Max.</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter grams" onblur="checkAnswer('reverse1', 50)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-indigo-600 focus:ring-4 focus:ring-indigo-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">g</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-slate-200">
+
+        <!-- SECTION 2: ATOM ECONOMY -->
+        <section id="economy" class="section-card space-y-8">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="p-3 bg-emerald-600 rounded-xl text-white shadow-lg"><i data-lucide="recycle" class="w-8 h-8"></i></div>
+                <h2 class="text-3xl font-bold text-slate-800">Part 2: Atom Economy & Sustainability</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-center">
+                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2 text-emerald-700">
+                        <i data-lucide="leaf" class="w-5 h-5"></i> "Green Chemistry"
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed text-lg">
+                        Atom economy identifies pathways that produce the <strong>least waste</strong>. It evaluates how much of the reactant mass becomes the desired product.
+                    </p>
+                    <div class="mt-6 p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
+                        <p class="text-sm text-emerald-800"><strong>Efficiency Rule:</strong> Addition reactions with only one product always have 100% Atom Economy.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-emerald-600 text-white p-8 rounded-3xl shadow-lg flex flex-col items-center justify-center text-center">
+                    <h3 class="text-xs font-bold uppercase tracking-widest opacity-80 mb-6 text-emerald-200">Atom Economy Formula</h3>
+                    <div class="flex flex-col items-center gap-4">
+                        <div class="flex items-center gap-6">
+                            <div class="flex flex-col items-center">
+                                <span class="pb-2 border-b-2 border-emerald-200 text-2xl font-bold italic">Mr of Desired Product</span>
+                                <span class="pt-2 text-2xl font-bold opacity-70">Total Mr of Reactants</span>
+                            </div>
+                            <span class="text-4xl font-bold text-emerald-200">× 100 %</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step-by-Step Example: Atom Economy -->
+            <div class="bg-emerald-50 p-8 rounded-[2.5rem] border border-emerald-100 shadow-inner">
+                <h3 class="text-xl font-bold text-emerald-900 mb-6 flex items-center gap-2">
+                    <i data-lucide="list-ordered" class="text-emerald-600"></i> Step-by-Step Method: Atom Economy
+                </h3>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-emerald-100">
+                        <p class="font-bold text-emerald-800 mb-2 underline">Scenario: Hydrogen Production</p>
+                        <p class="text-slate-600 italic">"CH₄ + H₂O → CO + 3H₂. Find the AE if 3H₂ is the desired product."</p>
+                    </div>
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-emerald-100 text-center">
+                            <span class="text-xs font-bold text-emerald-400 block mb-1">Step 01</span>
+                            <p class="text-sm font-bold">Total Mr Reactants</p>
+                            <p class="text-xs text-slate-500">CH₄(16) + H₂O(18)</p>
+                            <p class="text-lg text-emerald-600 font-bold">34</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-emerald-100 text-center">
+                            <span class="text-xs font-bold text-emerald-400 block mb-1">Step 02</span>
+                            <p class="text-sm font-bold">Mr Desired Product</p>
+                            <p class="text-xs text-slate-500">3 × H₂(2)</p>
+                            <p class="text-lg text-emerald-600 font-bold">6</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-emerald-100 text-center">
+                            <span class="text-xs font-bold text-emerald-400 block mb-1">Step 03</span>
+                            <p class="text-sm font-bold">Divide & Multiply</p>
+                            <p class="text-sm">(6 ÷ 34) × 100</p>
+                        </div>
+                        <div class="bg-emerald-600 p-4 rounded-xl shadow-md text-center text-white">
+                            <span class="text-xs font-bold text-emerald-200 block mb-1">Result</span>
+                            <p class="text-sm font-bold text-emerald-100">Atom Economy</p>
+                            <p class="text-xl font-black">17.6%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <h3 class="text-2xl font-bold text-slate-800 italic border-l-4 border-emerald-500 pl-4">Atom Economy Practice Lab</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-ae1">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-emerald-50 text-emerald-600 px-2 py-1 rounded-md uppercase">Ethanol: Fermentation</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Desired Mr: 92 | Total Mr Reactants: 180. Find AE.</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter %" onblur="checkAnswer('ae1', 51.1)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-emerald-600 focus:ring-4 focus:ring-emerald-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-ae2">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-emerald-50 text-emerald-600 px-2 py-1 rounded-md uppercase">Ethanol: Hydration</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Reaction: C₂H₄ + H₂O → C₂H₅OH. One product. Find AE.</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter %" onblur="checkAnswer('ae2', 100)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-emerald-600 focus:ring-4 focus:ring-emerald-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm flex flex-col justify-between" id="task-ae3">
+                        <div class="mb-4">
+                            <span class="text-[10px] font-bold bg-emerald-50 text-emerald-600 px-2 py-1 rounded-md uppercase">CuO Reduction</span>
+                            <p class="text-sm text-slate-500 mt-2 italic leading-snug">Desired Mr (2Cu): 127 | Total Mr Reactants: 171. Find AE.</p>
+                        </div>
+                        <div class="relative">
+                            <input type="number" placeholder="Enter %" onblur="checkAnswer('ae3', 74.3)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-emerald-600 focus:ring-4 focus:ring-emerald-100">
+                            <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                            <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-slate-200">
+
+        <!-- NEW SECTION: CONCEPTUAL PROGRESS CHECK -->
+        <section id="conceptual-check" class="section-card space-y-10">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="p-3 bg-slate-800 rounded-xl text-white shadow-lg"><i data-lucide="check-square" class="w-8 h-8"></i></div>
+                <h2 class="text-3xl font-bold text-slate-800">Part 3: Conceptual Progress Check</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Q1 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-4" id="q-yield">
+                    <p class="font-bold text-lg text-blue-800">1. What is percentage yield?</p>
+                    <textarea placeholder="Type your definition here..." onblur="markText('q-yield', ['actual', 'theoretical', 'ratio', 'efficiency'])" class="w-full p-4 border rounded-2xl h-32 focus:outline-none transition-all"></textarea>
+                    <div class="feedback-msg hidden text-sm font-bold flex items-center gap-2"></div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-4" id="q-economy">
+                    <p class="font-bold text-lg text-emerald-800">2. What is atom economy?</p>
+                    <textarea placeholder="Type your definition here..." onblur="markText('q-economy', ['reactant', 'product', 'waste', 'atoms'])" class="w-full p-4 border rounded-2xl h-32 focus:outline-none transition-all"></textarea>
+                    <div class="feedback-msg hidden text-sm font-bold flex items-center gap-2"></div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-4" id="q-limiting">
+                    <p class="font-bold text-lg text-slate-800">3. State three limiting factors of percentage yield?</p>
+                    <div class="space-y-3">
+                        <input type="text" placeholder="Factor 1" class="factor-input w-full p-3 border rounded-xl focus:outline-none transition-all">
+                        <input type="text" placeholder="Factor 2" class="factor-input w-full p-3 border rounded-xl focus:outline-none transition-all">
+                        <input type="text" placeholder="Factor 3" class="factor-input w-full p-3 border rounded-xl focus:outline-none transition-all">
+                        <button onclick="markFactors('q-limiting')" class="w-full py-3 bg-slate-800 text-white rounded-xl font-bold hover:bg-slate-700 transition-all">Mark Factors</button>
+                    </div>
+                    <div class="feedback-msg hidden text-sm font-bold flex items-center gap-2"></div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm space-y-4" id="q-addition">
+                    <p class="font-bold text-lg text-indigo-800">4. What is the percentage atom economy of addition reactions with only one product?</p>
+                    <div class="relative">
+                        <input type="number" placeholder="Enter %" onblur="checkAnswer('addition', 100)" class="task-input w-full p-4 border rounded-2xl outline-none transition-all focus:border-indigo-600 focus:ring-4 focus:ring-indigo-100">
+                        <span class="absolute right-4 top-4 text-slate-300 font-bold">%</span>
+                        <div class="success-icon hidden absolute -right-2 -top-2 text-green-500 bg-white rounded-full shadow-sm"><i data-lucide="check-circle"></i></div>
+                    </div>
+                    <div class="feedback-msg hidden text-sm font-bold">Correct! 100% efficiency.</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="max-w-6xl mx-auto px-6 mt-12 text-center text-slate-400 text-xs pb-10 border-t border-slate-200 pt-8">
+        <p>© Consolidate Interactive Module v2.5</p>
+        <p class="mt-2 opacity-50">Data derived from stoichiometric analysis of industrial reaction pathways.</p>
+    </footer>
+
+    <script>
+        // Initialization
+        window.onload = function() {
+            lucide.createIcons();
+        };
+
+        function checkAnswer(taskId, correctValue) {
+            const card = (taskId === 'addition') ? document.getElementById('q-addition') : document.getElementById(`task-${taskId}`);
+            if (!card) return;
+            const input = card.querySelector('input');
+            const icon = card.querySelector('.success-icon');
+            const feedback = card.querySelector('.feedback-msg');
+            
+            const val = parseFloat(input.value);
+            const tolerance = 0.1;
+
+            if (!isNaN(val) && Math.abs(val - correctValue) <= tolerance) {
+                input.classList.remove('incorrect-input');
+                input.classList.add('correct-input');
+                if (icon) icon.classList.remove('hidden');
+                if (feedback) feedback.classList.remove('hidden');
+            } else if (input.value !== "") {
+                input.classList.remove('correct-input');
+                input.classList.add('incorrect-input');
+                if (icon) icon.classList.add('hidden');
+                if (feedback) feedback.classList.add('hidden');
+            }
+        }
+
+        function markText(id, keywords) {
+            const container = document.getElementById(id);
+            const text = container.querySelector('textarea').value.toLowerCase();
+            const feedback = container.querySelector('.feedback-msg');
+            const textarea = container.querySelector('textarea');
+            
+            const matches = keywords.filter(word => text.includes(word));
+            const score = matches.length;
+
+            feedback.classList.remove('hidden');
+            if (score >= 2) {
+                textarea.className = "w-full p-4 border rounded-2xl h-32 focus:outline-none transition-all correct-input";
+                feedback.innerHTML = `<i data-lucide="check-circle" class="w-4 h-4 text-green-600"></i> <span class="text-green-600">Excellent! Your answer includes key scientific terms.</span>`;
+            } else if (text !== "") {
+                textarea.className = "w-full p-4 border rounded-2xl h-32 focus:outline-none transition-all incorrect-input";
+                feedback.innerHTML = `<i data-lucide="alert-circle" class="w-4 h-4 text-rose-600"></i> <span class="text-rose-600">Keep going! Try to include words like: ${keywords.join(', ')}.</span>`;
+            }
+            lucide.createIcons();
+        }
+
+        function markFactors(id) {
+            const container = document.getElementById(id);
+            const inputs = container.querySelectorAll('.factor-input');
+            const feedback = container.querySelector('.feedback-msg');
+            const keywords = ['side', 'transfer', 'incomplete', 'impure', 'reversible', 'gas', 'reactants', 'filtration'];
+            
+            let matchCount = 0;
+            inputs.forEach(input => {
+                const val = input.value.toLowerCase();
+                if (keywords.some(k => val.includes(k)) && val !== "") {
+                    input.className = "factor-input w-full p-3 border rounded-xl focus:outline-none transition-all correct-input";
+                    matchCount++;
+                } else if (val !== "") {
+                    input.className = "factor-input w-full p-3 border rounded-xl focus:outline-none transition-all incorrect-input";
+                }
+            });
+
+            feedback.classList.remove('hidden');
+            if (matchCount >= 3) {
+                feedback.innerHTML = `<i data-lucide="check-circle" class="w-4 h-4 text-green-600"></i> <span class="text-green-600">Correct! You identified three valid limiting factors.</span>`;
+            } else {
+                feedback.innerHTML = `<i data-lucide="info" class="w-4 h-4 text-slate-600"></i> <span class="text-slate-600">Identify three factors such as side reactions, transfer loss, or reversible reactions.</span>`;
+            }
+            lucide.createIcons();
+        }
+    </script>
+</body>
+</html>        
